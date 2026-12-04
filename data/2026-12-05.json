@@ -149,6 +149,28 @@
     },
     {
       "t": "2026-12-05T03:15:00+01:00",
+      "gross_est": 5711.5,
+      "net_plan_gen": null,
+      "net_plan_load": null,
+      "gross_actual": null,
+      "gross_plan": null,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 5490.26
+    },
+    {
+      "t": "2026-12-05T03:30:00+01:00",
+      "gross_est": 5698.99,
+      "net_plan_gen": null,
+      "net_plan_load": null,
+      "gross_actual": null,
+      "gross_plan": null,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 5483.676
+    },
+    {
+      "t": "2026-12-05T03:45:00+01:00",
       "gross_est": null,
       "net_plan_gen": null,
       "net_plan_load": null,
@@ -159,5 +181,5 @@
       "net_est": null
     }
   ],
-  "updated": "2026-12-04T15:01:27.173122+01:00"
+  "updated": "2026-12-04T15:31:04.240154+01:00"
 }
