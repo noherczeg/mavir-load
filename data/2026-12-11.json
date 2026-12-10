@@ -5,40 +5,62 @@
     {
       "t": "2026-12-11T00:00:00+01:00",
       "gross_est": 6156.72,
-      "net_plan_gen": 6190.561,
-      "net_plan_load": 5771.16,
+      "net_plan_gen": 6190.261,
+      "net_plan_load": 5785.56,
       "gross_actual": null,
-      "gross_plan": 6369.652,
+      "gross_plan": 6369.352,
       "net_load": null,
       "net_actual": null,
       "net_est": 5777.096,
-      "prod_gross_plan": 4358.352,
-      "prod_net_plan": 3935.37
+      "prod_gross_plan": 4358.452,
+      "prod_net_plan": 3934.77
     },
     {
       "t": "2026-12-11T00:15:00+01:00",
-      "gross_est": 5961.38,
+      "gross_est": 5930.9,
       "net_plan_gen": null,
       "net_plan_load": null,
       "gross_actual": null,
       "gross_plan": null,
       "net_load": null,
       "net_actual": null,
-      "net_est": 5645.892
+      "net_est": 5647.678
     },
     {
       "t": "2026-12-11T00:30:00+01:00",
-      "gross_est": 5864.91,
+      "gross_est": 5832.74,
       "net_plan_gen": null,
       "net_plan_load": null,
       "gross_actual": null,
       "gross_plan": null,
       "net_load": null,
       "net_actual": null,
-      "net_est": 5559.465
+      "net_est": 5562.83
     },
     {
       "t": "2026-12-11T00:45:00+01:00",
+      "gross_est": 5747.1,
+      "net_plan_gen": null,
+      "net_plan_load": null,
+      "gross_actual": null,
+      "gross_plan": null,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 5486.06
+    },
+    {
+      "t": "2026-12-11T01:00:00+01:00",
+      "gross_est": 5660.55,
+      "net_plan_gen": null,
+      "net_plan_load": null,
+      "gross_actual": null,
+      "gross_plan": null,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 5413.176
+    },
+    {
+      "t": "2026-12-11T01:15:00+01:00",
       "gross_est": null,
       "net_plan_gen": null,
       "net_plan_load": null,
@@ -49,5 +71,5 @@
       "net_est": null
     }
   ],
-  "updated": "2026-12-10T12:32:32.770117+01:00"
+  "updated": "2026-12-10T13:02:11.426137+01:00"
 }
