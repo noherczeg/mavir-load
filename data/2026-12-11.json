@@ -638,10 +638,10 @@
       "gross_est": 7011.69,
       "net_plan_gen": 6919.61,
       "net_plan_load": 7802.836,
-      "gross_actual": 6875.634,
+      "gross_actual": 6904.625,
       "gross_plan": 7102.103,
-      "net_load": 6684.334,
-      "net_actual": 6684.334,
+      "net_load": 6712.769,
+      "net_actual": 6712.769,
       "net_est": 6565.873,
       "prod_gross_plan": 5109.403,
       "prod_net_plan": 5620.113,
@@ -652,10 +652,10 @@
       "gross_est": 6980.03,
       "net_plan_gen": 6902.223,
       "net_plan_load": 7795.096,
-      "gross_actual": null,
+      "gross_actual": 6902.065,
       "gross_plan": 7085.39,
-      "net_load": null,
-      "net_actual": null,
+      "net_load": 6710.22,
+      "net_actual": 6710.22,
       "net_est": 6541.581,
       "prod_gross_plan": 5150.39,
       "prod_net_plan": 5683.778
@@ -665,10 +665,10 @@
       "gross_est": 6954.32,
       "net_plan_gen": 6936.15,
       "net_plan_load": 7801.064,
-      "gross_actual": null,
+      "gross_actual": 6880.252,
       "gross_plan": 7119.317,
-      "net_load": null,
-      "net_actual": null,
+      "net_load": 6691.234,
+      "net_actual": 6691.234,
       "net_est": 6514.69,
       "prod_gross_plan": 5156.217,
       "prod_net_plan": 5712.167
@@ -1260,6 +1260,28 @@
     },
     {
       "t": "2026-12-11T23:15:00+01:00",
+      "gross_est": 6346.53,
+      "net_plan_gen": 6344.431,
+      "net_plan_load": 6012.29,
+      "gross_actual": null,
+      "gross_plan": 6523.31,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 5987.128
+    },
+    {
+      "t": "2026-12-11T23:30:00+01:00",
+      "gross_est": 6279.67,
+      "net_plan_gen": 6320.779,
+      "net_plan_load": 5944.52,
+      "gross_actual": null,
+      "gross_plan": 6499.65,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 5915.209
+    },
+    {
+      "t": "2026-12-11T23:45:00+01:00",
       "gross_est": null,
       "net_plan_gen": null,
       "net_plan_load": null,
@@ -1270,5 +1292,5 @@
       "net_est": null
     }
   ],
-  "updated": "2026-12-11T11:01:29.250693+01:00"
+  "updated": "2026-12-11T11:33:26.801192+01:00"
 }
