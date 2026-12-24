@@ -5,40 +5,62 @@
     {
       "t": "2026-12-25T00:00:00+01:00",
       "gross_est": 4732.15,
-      "net_plan_gen": 4831.166,
-      "net_plan_load": 4378.824,
+      "net_plan_gen": 4833.866,
+      "net_plan_load": 4370.824,
       "gross_actual": null,
-      "gross_plan": 4999.744,
+      "gross_plan": 5002.444,
       "net_load": null,
       "net_actual": null,
       "net_est": 4508.598,
-      "prod_gross_plan": 3036.644,
-      "prod_net_plan": 2730.194
+      "prod_gross_plan": 3036.844,
+      "prod_net_plan": 2729.594
     },
     {
       "t": "2026-12-25T00:15:00+01:00",
-      "gross_est": 4523.35,
+      "gross_est": 4532.19,
       "net_plan_gen": null,
       "net_plan_load": null,
       "gross_actual": null,
       "gross_plan": null,
       "net_load": null,
       "net_actual": null,
-      "net_est": 4365.19
+      "net_est": 4356.926
     },
     {
       "t": "2026-12-25T00:30:00+01:00",
-      "gross_est": 4427.28,
+      "gross_est": 4437.25,
       "net_plan_gen": null,
       "net_plan_load": null,
       "gross_actual": null,
       "gross_plan": null,
       "net_load": null,
       "net_actual": null,
-      "net_est": 4269.228
+      "net_est": 4260.305
     },
     {
       "t": "2026-12-25T00:45:00+01:00",
+      "gross_est": 4357.42,
+      "net_plan_gen": null,
+      "net_plan_load": null,
+      "gross_actual": null,
+      "gross_plan": null,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 4177.043
+    },
+    {
+      "t": "2026-12-25T01:00:00+01:00",
+      "gross_est": 4287.52,
+      "net_plan_gen": null,
+      "net_plan_load": null,
+      "gross_actual": null,
+      "gross_plan": null,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 4106.951
+    },
+    {
+      "t": "2026-12-25T01:15:00+01:00",
       "gross_est": null,
       "net_plan_gen": null,
       "net_plan_load": null,
@@ -49,5 +71,5 @@
       "net_est": null
     }
   ],
-  "updated": "2026-12-24T12:31:22.440189+01:00"
+  "updated": "2026-12-24T13:01:27.269090+01:00"
 }
