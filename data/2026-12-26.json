@@ -5,23 +5,23 @@
     {
       "t": "2026-12-26T00:00:00+01:00",
       "gross_est": 4690.52,
-      "net_plan_gen": 4681.7,
-      "net_plan_load": 4450.985,
+      "net_plan_gen": 4669.9,
+      "net_plan_load": 4342.285,
       "gross_actual": null,
-      "gross_plan": 4851.604,
+      "gross_plan": 4839.804,
       "net_load": null,
       "net_actual": null,
       "net_est": 4473.138,
-      "prod_gross_plan": 3110.304,
+      "prod_gross_plan": 3111.104,
       "prod_net_plan": 2766.03
     },
     {
       "t": "2026-12-26T00:15:00+01:00",
       "gross_est": 4625.31,
-      "net_plan_gen": null,
+      "net_plan_gen": 247.484,
       "net_plan_load": null,
       "gross_actual": null,
-      "gross_plan": null,
+      "gross_plan": 247.484,
       "net_load": null,
       "net_actual": null,
       "net_est": 4424.479
@@ -29,10 +29,10 @@
     {
       "t": "2026-12-26T00:30:00+01:00",
       "gross_est": 4556.93,
-      "net_plan_gen": null,
+      "net_plan_gen": 260.481,
       "net_plan_load": null,
       "gross_actual": null,
-      "gross_plan": null,
+      "gross_plan": 260.481,
       "net_load": null,
       "net_actual": null,
       "net_est": 4359.422
@@ -40,10 +40,10 @@
     {
       "t": "2026-12-26T00:45:00+01:00",
       "gross_est": 4492.34,
-      "net_plan_gen": null,
+      "net_plan_gen": 269.476,
       "net_plan_load": null,
       "gross_actual": null,
-      "gross_plan": null,
+      "gross_plan": 269.476,
       "net_load": null,
       "net_actual": null,
       "net_est": 4296.488
@@ -51,10 +51,10 @@
     {
       "t": "2026-12-26T01:00:00+01:00",
       "gross_est": 4427.71,
-      "net_plan_gen": null,
+      "net_plan_gen": 272.476,
       "net_plan_load": null,
       "gross_actual": null,
-      "gross_plan": null,
+      "gross_plan": 272.476,
       "net_load": null,
       "net_actual": null,
       "net_est": 4236.604
@@ -62,10 +62,10 @@
     {
       "t": "2026-12-26T01:15:00+01:00",
       "gross_est": 4352.74,
-      "net_plan_gen": null,
+      "net_plan_gen": 236.991,
       "net_plan_load": null,
       "gross_actual": null,
-      "gross_plan": null,
+      "gross_plan": 236.991,
       "net_load": null,
       "net_actual": null,
       "net_est": 4164.617
@@ -73,10 +73,10 @@
     {
       "t": "2026-12-26T01:30:00+01:00",
       "gross_est": 4301.8,
-      "net_plan_gen": null,
+      "net_plan_gen": 215.993,
       "net_plan_load": null,
       "gross_actual": null,
-      "gross_plan": null,
+      "gross_plan": 215.993,
       "net_load": null,
       "net_actual": null,
       "net_est": 4111.34
@@ -84,10 +84,10 @@
     {
       "t": "2026-12-26T01:45:00+01:00",
       "gross_est": 4263.04,
-      "net_plan_gen": null,
+      "net_plan_gen": 218.993,
       "net_plan_load": null,
       "gross_actual": null,
-      "gross_plan": null,
+      "gross_plan": 218.993,
       "net_load": null,
       "net_actual": null,
       "net_est": 4069.315
@@ -95,16 +95,38 @@
     {
       "t": "2026-12-26T02:00:00+01:00",
       "gross_est": 4231.55,
-      "net_plan_gen": null,
+      "net_plan_gen": 218.0,
       "net_plan_load": null,
       "gross_actual": null,
-      "gross_plan": null,
+      "gross_plan": 218.0,
       "net_load": null,
       "net_actual": null,
       "net_est": 4036.913
     },
     {
       "t": "2026-12-26T02:15:00+01:00",
+      "gross_est": 4220.13,
+      "net_plan_gen": 217.836,
+      "net_plan_load": null,
+      "gross_actual": null,
+      "gross_plan": 217.836,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 4019.45
+    },
+    {
+      "t": "2026-12-26T02:30:00+01:00",
+      "gross_est": 4200.75,
+      "net_plan_gen": 216.836,
+      "net_plan_load": null,
+      "gross_actual": null,
+      "gross_plan": 216.836,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 3995.236
+    },
+    {
+      "t": "2026-12-26T02:45:00+01:00",
       "gross_est": null,
       "net_plan_gen": null,
       "net_plan_load": null,
@@ -115,5 +137,5 @@
       "net_est": null
     }
   ],
-  "updated": "2026-12-25T14:01:23.351575+01:00"
+  "updated": "2026-12-25T14:31:27.510509+01:00"
 }
