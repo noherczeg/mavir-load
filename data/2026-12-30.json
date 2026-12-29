@@ -5,10 +5,10 @@
     {
       "t": "2026-12-30T00:00:00+01:00",
       "gross_est": 5001.54,
-      "net_plan_gen": 5079.294,
+      "net_plan_gen": 5077.394,
       "net_plan_load": 4828.675,
       "gross_actual": null,
-      "gross_plan": 5242.612,
+      "gross_plan": 5240.712,
       "net_load": null,
       "net_actual": null,
       "net_est": 4693.334,
@@ -83,10 +83,10 @@
     {
       "t": "2026-12-30T01:30:00+01:00",
       "gross_est": 4478.69,
-      "net_plan_gen": 4802.932,
+      "net_plan_gen": 4803.932,
       "net_plan_load": 4293.736,
       "gross_actual": null,
-      "gross_plan": 4966.373,
+      "gross_plan": 4967.373,
       "net_load": null,
       "net_actual": null,
       "net_est": 4241.342,
@@ -109,10 +109,10 @@
     {
       "t": "2026-12-30T02:00:00+01:00",
       "gross_est": 4402.75,
-      "net_plan_gen": 4752.723,
+      "net_plan_gen": 4752.323,
       "net_plan_load": 4262.185,
       "gross_actual": null,
-      "gross_plan": 4916.164,
+      "gross_plan": 4915.764,
       "net_load": null,
       "net_actual": null,
       "net_est": 4171.56,
@@ -291,10 +291,10 @@
     {
       "t": "2026-12-30T05:30:00+01:00",
       "gross_est": 4504.23,
-      "net_plan_gen": 4844.146,
+      "net_plan_gen": 4840.346,
       "net_plan_load": 4366.614,
       "gross_actual": null,
-      "gross_plan": 5007.588,
+      "gross_plan": 5003.787,
       "net_load": null,
       "net_actual": null,
       "net_est": 4223.51,
@@ -304,10 +304,10 @@
     {
       "t": "2026-12-30T05:45:00+01:00",
       "gross_est": 4544.4,
-      "net_plan_gen": 4819.475,
+      "net_plan_gen": 4818.175,
       "net_plan_load": 4407.309,
       "gross_actual": null,
-      "gross_plan": 4982.916,
+      "gross_plan": 4981.616,
       "net_load": null,
       "net_actual": null,
       "net_est": 4257.212
@@ -315,16 +315,38 @@
     {
       "t": "2026-12-30T06:00:00+01:00",
       "gross_est": 4582.56,
-      "net_plan_gen": 4698.67,
+      "net_plan_gen": 4695.57,
       "net_plan_load": 4441.418,
       "gross_actual": null,
-      "gross_plan": 4862.122,
+      "gross_plan": 4859.023,
       "net_load": null,
       "net_actual": null,
       "net_est": 4304.622
     },
     {
       "t": "2026-12-30T06:15:00+01:00",
+      "gross_est": 4670.79,
+      "net_plan_gen": 4321.733,
+      "net_plan_load": 4495.278,
+      "gross_actual": null,
+      "gross_plan": 4485.198,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 4388.585
+    },
+    {
+      "t": "2026-12-30T06:30:00+01:00",
+      "gross_est": 4739.13,
+      "net_plan_gen": 4424.097,
+      "net_plan_load": 4568.682,
+      "gross_actual": null,
+      "gross_plan": 4587.561,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 4455.456
+    },
+    {
+      "t": "2026-12-30T06:45:00+01:00",
       "gross_est": null,
       "net_plan_gen": null,
       "net_plan_load": null,
@@ -335,5 +357,5 @@
       "net_est": null
     }
   ],
-  "updated": "2026-12-29T18:01:29.704943+01:00"
+  "updated": "2026-12-29T18:31:19.280219+01:00"
 }
