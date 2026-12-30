@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "tz": "Europe/Budapest",
+  "points": [
+    {
+      "t": "2026-12-31T00:00:00+01:00",
+      "gross_est": 4936.84,
+      "net_plan_gen": 5349.001,
+      "net_plan_load": 4668.682,
+      "gross_actual": null,
+      "gross_plan": 5511.493,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 4597.954,
+      "prod_gross_plan": 2866.093,
+      "prod_net_plan": 2526.658
+    },
+    {
+      "t": "2026-12-31T00:15:00+01:00",
+      "gross_est": null,
+      "net_plan_gen": null,
+      "net_plan_load": null,
+      "gross_actual": null,
+      "gross_plan": null,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": null
+    }
+  ],
+  "updated": "2026-12-30T12:01:18.252714+01:00"
+}
