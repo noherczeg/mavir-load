@@ -5,40 +5,62 @@
     {
       "t": "2027-01-02T00:00:00+01:00",
       "gross_est": 4699.76,
-      "net_plan_gen": 4672.407,
-      "net_plan_load": 4529.422,
+      "net_plan_gen": 4649.207,
+      "net_plan_load": 4528.826,
       "gross_actual": null,
-      "gross_plan": 4835.519,
+      "gross_plan": 4812.319,
       "net_load": null,
       "net_actual": null,
       "net_est": 4416.017,
-      "prod_gross_plan": 2919.019,
-      "prod_net_plan": 2633.294
+      "prod_gross_plan": 2921.019,
+      "prod_net_plan": 2632.31
     },
     {
       "t": "2027-01-02T00:15:00+01:00",
-      "gross_est": 4587.04,
+      "gross_est": 4587.55,
       "net_plan_gen": null,
       "net_plan_load": null,
       "gross_actual": null,
       "gross_plan": null,
       "net_load": null,
       "net_actual": null,
-      "net_est": 4376.269
+      "net_est": 4385.944
     },
     {
       "t": "2027-01-02T00:30:00+01:00",
-      "gross_est": 4505.11,
+      "gross_est": 4508.2,
       "net_plan_gen": null,
       "net_plan_load": null,
       "gross_actual": null,
       "gross_plan": null,
       "net_load": null,
       "net_actual": null,
-      "net_est": 4329.215
+      "net_est": 4338.88
     },
     {
       "t": "2027-01-02T00:45:00+01:00",
+      "gross_est": 4435.99,
+      "net_plan_gen": null,
+      "net_plan_load": null,
+      "gross_actual": null,
+      "gross_plan": null,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 4281.062
+    },
+    {
+      "t": "2027-01-02T01:00:00+01:00",
+      "gross_est": 4355.88,
+      "net_plan_gen": null,
+      "net_plan_load": null,
+      "gross_actual": null,
+      "gross_plan": null,
+      "net_load": null,
+      "net_actual": null,
+      "net_est": 4209.888
+    },
+    {
+      "t": "2027-01-02T01:15:00+01:00",
       "gross_est": null,
       "net_plan_gen": null,
       "net_plan_load": null,
@@ -49,5 +71,5 @@
       "net_est": null
     }
   ],
-  "updated": "2027-01-01T12:30:50.009943+01:00"
+  "updated": "2027-01-01T13:01:16.749675+01:00"
 }
